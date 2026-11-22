@@ -30,6 +30,8 @@ Diagrammet viser tre tabeller:
 - **bilder** – hvert bilde hører til én elev gjennom fremmednøkkelen `elev_id`. Selve bildefila ligger ikke i databasen. Vi lagrer bare stien til fila i `bilde_path`, for eksempel `bilder/ola_nordmann.jpg`. En elev kan ha flere bilder.
 
 ## Steg 1: Opprett databasen
+Åpne pgAdmin og logg inn med brukernavn og passord.
+
 1. Høyreklikk på **Databases** og velg **Create → Database…**
 
 ![Bilde som viser hvordan en lager ny database i pgAdmin 4](../../Bilder/API/API_pgAdmin_nyDatabase.png)
