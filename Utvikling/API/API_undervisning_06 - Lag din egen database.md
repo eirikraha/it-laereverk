@@ -159,7 +159,7 @@ Databasen er nå klar. I neste fil, *Lag ditt eget API mot databasen*, kobler vi
 
 ## Oppgaver
 1. Lag en ny database som du kaller "bybrukerdatabase" med tabellene: bruker, by og profilbilde:
-    - Tabellen by skal inneholde id, navn på by og navn på Borgermester
+    - Tabellen byer skal inneholde id, navn på by og navn på Borgermester
     - Tabellen bruker skal inneholde id, fornavn, etternavn, e-post og by_id (fremmednøkkel)
     - Tabellen profilbilde skal inneholde id, bilde_path og bruker_id (fremmednøkkel)
 
