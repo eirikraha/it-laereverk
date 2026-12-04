@@ -302,6 +302,3 @@ node server.js
 ```
 
 Gå så til linken du får opp. Viser PokeDex'en?
-
-## Oppgave
-Bruk OBS til å spille inn en film hvor du forklarer index.html og server.js linje for linje og send til læreren.

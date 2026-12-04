@@ -30,6 +30,8 @@ Diagrammet viser tre tabeller:
 - **bilder** – hvert bilde hører til én elev gjennom fremmednøkkelen `elev_id`. Selve bildefila ligger ikke i databasen. Vi lagrer bare stien til fila i `bilde_path`, for eksempel `bilder/ola_nordmann.jpg`. En elev kan ha flere bilder.
 
 ## Steg 1: Opprett databasen
+Åpne pgAdmin og logg inn med brukernavn og passord.
+
 1. Høyreklikk på **Databases** og velg **Create → Database…**
 
 ![Bilde som viser hvordan en lager ny database i pgAdmin 4](../../Bilder/API/API_pgAdmin_nyDatabase.png)
@@ -157,7 +159,7 @@ Databasen er nå klar. I neste fil, *Lag ditt eget API mot databasen*, kobler vi
 
 ## Oppgaver
 1. Lag en ny database som du kaller "bybrukerdatabase" med tabellene: bruker, by og profilbilde:
-    - Tabellen by skal inneholde id, navn på by og navn på Borgermester
+    - Tabellen byer skal inneholde id, navn på by og navn på Borgermester
     - Tabellen bruker skal inneholde id, fornavn, etternavn, e-post og by_id (fremmednøkkel)
     - Tabellen profilbilde skal inneholde id, bilde_path og bruker_id (fremmednøkkel)
 

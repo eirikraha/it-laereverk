@@ -417,7 +417,18 @@ Du skal få statuskoden `201 Created` og den nye eleven tilbake, med en `elev_id
 
 ## Oppgaver
 
-**Oppgave 1: Feil input**
+Velg en av disse 2 versjonene for oppgave 1:
+
+**Oppgave 1: Lag server.js for bybrukerdatabasen fra forrige fil**
+Lag server.js for bybrukerdatabase og sett den opp med tilsvarende endepunkt som i denne oppgaven. (GET byer, GET brukere, GET brukere/:id, POST brukere, DELETE brukere/:id). Du får ikke bruke KI til denne oppgaven.
+
+
+**Oppgave 1: Forklar koden**
+Bruk OBS til å spille inn en film hvor du forklarer `server.js` og send til læreren. Husk å forklare hvorfor vi bruker `$1` i stedet for å lime verdien rett inn i SQL-en.
+
+**Oppgave 2: Feil input**
+Lag elever-databasen og elev-apiet slik det er beskrevet her og i forrige oppgave.
+
 Prøv disse i nettleseren. Hvilken statuskode får du, og hvilken del av koden i `server.js` er det som sender svaret? (Statuskoden finner du i fanen **Network** i utviklerverktøyene, `F12`.)
 - `GET /elever/abc`
 - `GET /elever/999`
@@ -429,11 +440,3 @@ Har du lært Postman, kan du også prøve:
 - `POST /elever` med `"klasse_id": 99`
 - `POST /elever` uten `etternavn`
 - `DELETE /elever/999`
-
-Velg en av disse 2 versjonene for oppgave 2:
-
-**Oppgave 2: Lag server.js for bybrukerdatabasen fra forrige fil**
-Lag server.js for bybrukerdatabase og sett den opp med tilsvarende endepunkt som i denne oppgaven. (GET byer, GET brukere, GET brukere/:id, POST brukere, DELETE brukere/:id). Du får ikke bruke KI til denne oppgaven.
-
-**Oppgave 2: Forklar koden**
-Bruk OBS til å spille inn en film hvor du forklarer `server.js` og send til læreren. Husk å forklare hvorfor vi bruker `$1` i stedet for å lime verdien rett inn i SQL-en.
